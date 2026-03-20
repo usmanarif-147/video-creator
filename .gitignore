@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+storage/voice_samples/*
+storage/audio/*
+storage/images/*
+storage/videos/*
+storage/db/*
+!storage/*/.gitkeep
+.venv/
+*.egg-info/
+dist/
+build/
